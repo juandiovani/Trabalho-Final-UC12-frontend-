@@ -1,0 +1,33 @@
+.footer{
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.footer h2{
+    font-family: 'Oswald', sans-serif;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.footer p{
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+.sociais{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.sociais a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sociais a:hover{
+    color: #b7c6a5;
+}

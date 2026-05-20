@@ -1,0 +1,65 @@
+@media(max-width: 1000px){
+
+    .hero-content h1{
+        font-size: 60px;
+        line-height: 70px;
+    }
+
+    .card,
+    .card.reverse,
+    .about{
+        flex-direction: column;
+    }
+
+    .card img{
+        width: 100%;
+    }
+
+    .blog-container{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 768px){
+
+    .nav-links{
+        position: absolute;
+        top: 100%;
+        right: 0;
+
+        background: rgba(0,0,0,0.95);
+
+        width: 250px;
+
+        flex-direction: column;
+        padding: 25px;
+
+        display: none;
+    }
+
+    .nav-links.active{
+        display: flex;
+    }
+
+    .menu-btn{
+        display: block;
+    }
+
+    .hero-content h1{
+        font-size: 45px;
+        line-height: 55px;
+    }
+
+    .section-title h2,
+    .about-text h2{
+        font-size: 45px;
+    }
+
+    .card-info h3{
+        font-size: 35px;
+    }
+
+    .nav-barraDeNavegacao{
+        padding: 20px;
+    }
+}

@@ -1,0 +1,72 @@
+.destinations{
+    padding: 120px 10%;
+}
+
+.section-title{
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.section-title span{
+    color: #999;
+    font-style: italic;
+}
+
+.section-title h2{
+    font-family: 'Oswald', sans-serif;
+    font-size: 70px;
+    margin-top: 10px;
+}
+
+.section-title h2 span{
+    color: #b7c6a5;
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.card.reverse{
+    flex-direction: row-reverse;
+}
+
+.card img{
+    width: 50%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.card-info{
+    flex: 1;
+}
+
+.card-info span{
+    color: #999;
+    font-style: italic;
+}
+
+.card-info h3{
+    font-family: 'Oswald', sans-serif;
+    font-size: 50px;
+    margin: 20px 0;
+}
+
+.card-info p{
+    color: #555;
+    line-height: 28px;
+    margin-bottom: 25px;
+}
+
+.card-info a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}

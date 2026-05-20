@@ -1,0 +1,45 @@
+.about{
+    padding: 120px 10%;
+
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    background: white;
+}
+
+.about-image img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.about-image,
+.about-text{
+    flex: 1;
+}
+
+.about-text span{
+    color: #999;
+    font-style: italic;
+}
+
+.about-text h2{
+    font-family: 'Oswald', sans-serif;
+    font-size: 65px;
+    margin: 20px 0;
+}
+
+.about-text p{
+    color: #555;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+.about-text button{
+    padding: 15px 40px;
+    border: none;
+    background: #b7c6a5;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
